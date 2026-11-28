@@ -1,21 +1,38 @@
-.expo-check/
+# Dependencies
 node_modules/
+
+# Expo and generated build output
 .expo/
-/a
-/.local-backups/
+.expo-shared/
 dist/
+web-build/
+*.tsbuildinfo
+
+# Local runtime data and backups
+/.local-backups/
+/.runtime/
+/a
 backend/uploads/
-.DS_Store
-*.log
+
+# Environment files (keep examples)
 .env
 .env.*
 !.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
 
-# Expo / React Native local files
+# Editor and OS files
+.DS_Store
+Thumbs.db
 .idea/
 .vscode/
+
+# Logs, local certificates and signing keys
+*.log
 *.jks
 *.p8
 *.p12
 *.key
 *.mobileprovision
+node_modules
